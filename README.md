@@ -1436,6 +1436,7 @@ _Software to help with game engine / video game development._
 - 🆓 [Piskel](https://www.piskelapp.com) - Online editor for animated sprites & pixel art. [[Source](https://github.com/piskelapp/piskel)]
 - 💰 [PixaTool](https://kronbits.itch.io/pixatool) - Create pixel art by converting your images, sprites or videos.
 - 💰 [Pixel FX](https://codemanu.itch.io/particle-fx-designer) - Create pixel art particle effects and render them to sprite sheets.
+- 🎉 [PixelFx Studio](https://pixelfx.io/) - Free, MIT-licensed browser library of 244 animated pixel art VFX (based on Patch's pixelfx) with live palette/timing customization and PNG sprite sheet + JSON export. [[Source](https://github.com/seraseraqqq/pixelfx-studio)]
 - 🎉 [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) - Open source pixel art multitool. [[Web Version](https://orama-interactive.itch.io/pixelorama)]
 - 💰 [Smear FX](https://codemanu.itch.io/smear-fx) - Make your 2D animations juicy by adding some smearing to them.
 - 💰 [Sprite Illuminator](https://www.codeandweb.com/spriteilluminator) - Create stunning light effects with 2D sprites in your game engine.
