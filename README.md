@@ -20,11 +20,13 @@ This includes things typically not found in low-level game engines, app / game f
     - [AAA](#aaa)
     - [Commercial](#commercial)
     - [Specialty](#specialty)
+    - [Visual Programming](#visual-programming)
 - [Learning](#learning)
     - [Computer Graphics](#computer-graphics)
     - [Engine Development](#engine-development)
     - [Game Development](#game-development)
     - [Graphical User Interface](#graphical-user-interface)
+    - [Math](#math)
     - [Programming](#programming)
 - [Libraries](#libraries)
     - [BASIC](#basic)
@@ -152,6 +154,10 @@ _Production ready game engines to tinker with, explore, learn and inspire._
 - 🔒 [Twine](https://github.com/klembot/twinejs) - Tool for telling interactive, nonlinear stories.
 - 💸 [Unbound](https://www.unbound.io/) - SDF‑powered game engine. Intuitively sculpt & script 3D games.
 
+### Visual Programming
+- 🆓 [Microsoft MakeCode Arcade](https://arcade.makecode.com/) - Block-based retro game development.
+- 🔒 [Scratch](https://github.com/scratchfoundation/scratch-editor) - Block-based programming for games and animations. [[Website](https://scratch.mit.edu/)]
+
 <br />
 <br />
 
@@ -262,6 +268,10 @@ _Info on topics necessary for designing and developing game engines._
 ### Graphical User Interface
 - 📚 [List of Widget Toolkits](https://en.wikipedia.org/wiki/List_of_widget_toolkits) - Gui frameworks across all platforms and languages.
 
+### Math
+- Books
+    - 📚 [3D Math Primer for Graphics and Game Development](https://gamemath.com/) - Vectors, matrices, geometry and more.
+
 ### Programming
 - 📚 [Big-O Cheat Sheet](https://www.bigocheatsheet.com) - Big-O complexities of algorithms used in computer science.
 - 🌎 [Deadlock Empire](https://deadlockempire.github.io/#menu) - Interactive tutorial to master threads and concurrency.
@@ -269,6 +279,8 @@ _Info on topics necessary for designing and developing game engines._
 - 📚 [Games of Coding](https://github.com/michelpereira/awesome-games-of-coding) - Games that teach you a programming language.
 - 🌎 [Geeks for Geeks](https://www.geeksforgeeks.org) - Tutorials, articles, courses, coding competitions, jobs and more.
 - 📚 [Learn to Program](https://github.com/karlhorky/learn-to-program) - Educational resources to learn to program.
+- 📚 [Learn X in Y Minutes](https://learnxinyminutes.com/) - Quick, code-based introductions to programming languages.
+- 📚 [Refactoring and Design Patterns](https://refactoring.guru/) - Illustrated guides to design patterns and refactoring.
 - 📚 [TIOBE Index](https://www.tiobe.com/tiobe-index/) - Popularity of programming languages, updated monthly.
 
 <br />
@@ -291,8 +303,10 @@ _Language specific game engine development libraries / frameworks / code._
 - 📚 [Learn C Programming](https://www.programiz.com/c-programming) - Excellent tutorials that will guide you to learn C programming.
 - C: App Framework
     - 🎉 [Allegro](https://github.com/liballeg/allegro5) - Cross-platform library aimed at video game and multimedia apps.
+    - 🎉 [freeglut](https://github.com/freeglut/freeglut) - Open source implementation of the OpenGL Utility Toolkit (GLUT).
     - 🎉 [glfw](https://github.com/glfw/glfw) - Cross-platform API for windowing, graphics contexts, input and events.
     - 🎉 [MiniFB](https://github.com/emoon/minifb) - Creates a cross-platform frame buffer for drawing pixels.
+    - 🎉 [RGFW](https://github.com/ColleagueRiley/RGFW) - Single-header library for cross-platform windowing and input.
     - 🎉 [SDL](https://github.com/libsdl-org/SDL) 🔥 - Low-level access to audio, keyboard, mouse, joystick, and graphics hardware.
     - 🎉 [Sokol](https://github.com/floooh/sokol) 🔥 - Single-file libraries for graphics, windowing, file handling, audio and more.
 - C: Audio
@@ -343,6 +357,7 @@ _Language specific game engine development libraries / frameworks / code._
 - C: Graphics - 2D
     - 🎉 [NanoVG](https://github.com/memononen/nanovg) - OpenGL-based 2D vector drawing library for UI and visualizations.
     - 🎉 [Tilengine](https://github.com/megamarc/Tilengine) - 2D graphics with raster effects for retro style game development.
+    - 🎉 [vkvg](https://github.com/jpbruyere/vkvg) - Vulkan-based 2D vector graphics library with a _Cairo_-like API.
 - C: Graphics - 3D
     - 🎉 [Sokol Gfx](https://github.com/floooh/sokol/blob/master/sokol_gfx.h) - Cross-platform, single-file graphics. [[Examples](https://floooh.github.io/sokol-html5/)]
     - 🎉 [Sokol Graphics Painter](https://github.com/edubart/sokol_gp) - 2D graphics painter implemented with _Sokol_.
@@ -387,13 +402,19 @@ _Language specific game engine development libraries / frameworks / code._
 - 📚 [Awesome C++](https://github.com/fffaraz/awesome-cpp) - List of awesome C++ frameworks, libraries, and resources.
 - 📚 [Awesome C++ Game Dev](https://github.com/Caerind/AwesomeCppGameDev) - List of awesome C++ things for Game Development.
 - 📚 [Awesome Hpp](https://github.com/p-ranav/awesome-hpp) - List of awesome header-only C++ libraries.
+- 📚 [C++ Book Guide](https://stackoverflow.com/questions/388242) - Community-curated list of recommended C++ books.
+- 📚 [C++ Cheat Sheets and Beginner's Guide](https://hackingcpp.com/index) - Visual guides to C++ and its standard library.
+- 📚 [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) - Best practices for modern C++.
 - 🌎 [C++ Papyrus](https://caiorss.github.io/C-Cpp-Notes/index.html) - Basic to advanced topics with modern C++ examples.
 - 🌎 [cppreference.com](https://en.cppreference.com/w/cpp) - Online reference for C, C++, and the STL.
 - 📚 [Learn C++](https://www.learncpp.com) 🔥 - Walks you through all the steps to write, compile, and debug C++.
+- 📚 [Modern C++ Tutorials](https://www.studyplan.dev/) - Beginner to advanced C++ courses with practical examples.
+- 📚 [Modern CMake](https://cliutils.gitlab.io/modern-cmake) - Guide to building and managing C++ projects with CMake.
 - 📚 [Modern Cpp Features](https://github.com/AnthonyCalandra/modern-cpp-features) - Cheatsheet of modern C++ language and library features.
 - C++: App Framework
     - 🎉 [Cinder](https://github.com/cinder/Cinder) - App / graphics library for macOS, Windows, Linux, iOS. [[Website](https://libcinder.org)]
     - 🎉 [Cross Window](https://github.com/alaingalvan/CrossWindow) - Platform library for managing windows and other OS tasks.
+    - 🎉 [openFrameworks](https://github.com/openframeworks/openFrameworks) - Cross-platform toolkit for creative coding.
     - 🎉 [SFML](https://github.com/SFML/SFML) 🔥 - Cross-platform access to windowing, graphics, audio and networking.
 - C++: Animation
     - 🎉 [Ozz-Animation](https://github.com/guillaumeblanc/ozz-animation) - Skeletal animation library and toolset.
@@ -425,6 +446,7 @@ _Language specific game engine development libraries / frameworks / code._
     - 🎉 [Imgui-Filebrowser](https://github.com/AirGuanZ/imgui-filebrowser) - Header-only file browser implementation for _Dear ImGui_ in C++17.
 - C++: Game Engine w/Editor
     - 🎉 [AnKi 3D Engine](https://github.com/godlikepanos/anki-3d-engine) - Vulkan backend, modern renderer, scripting, physics and more.
+    - 🎉 [Cafu Engine](https://bitbucket.org/cafu/cafu) - Cross-platform 3D engine with Lua scripting. [[Website](https://www.cafu.de/)]
     - 🔒 [Crown Engine](https://github.com/crownengine/crown) - Data-driven 3D and 2D game engine.
     - 🎉 [Crystal Engine](https://github.com/neelmewada/CrystalEngine) - Vulkan backend with PBR and styled GUI (_CrystalWidgets_).
     - 🎉 [Doriax](https://github.com/doriaxengine/doriax) - Cross-platform for 2D/3D projects. Formerly _Supernova_.
@@ -442,6 +464,7 @@ _Language specific game engine development libraries / frameworks / code._
     - 🎉 [Lumix Engine](https://github.com/nem0/LumixEngine) - 3D game engine with _Dear ImGui_ based editor.
     - 🎉 [MxEngine](https://github.com/asc-community/MxEngine) - Modern-C++ general-purpose 3D game engine.
     - 🔒 [neoGFX](https://github.com/i42output/neogfx) - Cross-platform app and game engine.
+    - 🎉 [Nuake](https://github.com/antopilo/Nuake) - _Quake_-inspired 3D engine with _TrenchBroom_ integration.
     - 🎉 [ÖbEngine](https://github.com/ObEngine/ObEngine) - 2D engine with Lua scripting built with _SFML_.
     - 🎉 [Overload](https://github.com/adriengivry/Overload) - Well documented 3D game engine inspired by industry standards.
     - 🎉 [Razix Engine](https://github.com/Pikachuxxxx/Razix) - High-performance research engine for production pipeline.
@@ -452,6 +475,7 @@ _Language specific game engine development libraries / frameworks / code._
     - 🔒 [UPBGE](https://github.com/UPBGE/upbge) - Blender Game Engine, originally forked from _Blender_.
 - C++: Game Framework
     - 🎉 [Acid](https://github.com/EQMG/Acid) - Modern C++17 and structured to be fast, simple, and modular.
+    - 🎉 [B3D Framework](https://github.com/GameFoundry/B3DFramework) - Modular 3D framework with ECS and Vulkan rendering.
     - 🎉 [blah](https://github.com/NoelFB/blah) - Small 2D game framework.
     - 🎉 [Cocos2d-x](https://github.com/cocos2d/cocos2d-x) - Widely used in indie game dev community.
     - 🎉 [Cute Framework](https://github.com/RandyGaul/cute_framework) - Simple and consise framework for making 2D games.
@@ -626,7 +650,7 @@ _Language specific game engine development libraries / frameworks / code._
 - C#: Game Engine w/Editor
     - 🎉 [Duality](https://github.com/AdamsLair/duality) - Modular 2D engine, editor built with _OpenTK_.
     - 🎉 [Flat Red Ball](https://github.com/vchelaru/FlatRedBall) - 2D game engine & design tools, built with _MonoGame_. [[Website](https://flatredball.com/)]
-    - 🎉 [Murder](https://github.com/isadorasophia/murder) - Pixel-art, ECS game engine built on _MonoGame_. [[Docs](https://isadorasophia.com/murder/)]
+    - 🎉 [Murder](https://github.com/isadorasophia/murder) - Pixel-art, ECS game engine built on _MonoGame_.
     - 🎉 [Prowl](https://github.com/ProwlEngine/Prowl) - 3D game engine inspired by _Unity_.
     - 🎉 [Stride](https://github.com/stride3d/stride) - Game engine for realistic rendering and VR. Formerly _Xenko_. [[Website](https://www.stride3d.net/)]
     - 💸 [Unity](https://store.unity.com/) - Biggest name in game engines, industry standard.
@@ -642,6 +666,7 @@ _Language specific game engine development libraries / frameworks / code._
     - 🎉 [ImageSharp](https://github.com/SixLabors/ImageSharp) - Modern, cross-platform, 2D graphics library for .NET.
 - C#: Graphics - 3D
     - 🎉 [OpenTK](https://github.com/opentk/opentk) - Open Toolkit, C# bindings for OpenGL. [[LearnOpenTK](https://github.com/opentk/LearnOpenTK)]
+    - 🎉 [Silk.NET](https://github.com/dotnet/Silk.NET) - .NET bindings for OpenGL, Vulkan, DirectX, WebGPU and more.
     - 🎉 [Veldrid](https://github.com/mellinoe/veldrid) - Cross-platform, graphics API-agnostic rendering and compute library for .NET.
 - C#: Gui
     - 🎉 [Apos.Gui](https://github.com/Apostolique/Apos.Gui) - UI library for _MonoGame_.
@@ -759,8 +784,6 @@ _Language specific game engine development libraries / frameworks / code._
     - 🎉 [HxColorToolkit](https://github.com/andyli/hxColorToolkit) - Library for color conversion and color scheme generation.
     - 🎉 [HxMath](https://github.com/tbrosman/hxmath) - Game-oriented math library for the Haxe language.
     - 🎉 [SteamWrap](https://github.com/larsiusprime/SteamWrap) - Haxe native extension for the Steam API.
-- Haxe: Visual Programming / Nodes
-    - 🎉 [Haxe-Blockly](https://github.com/nickmain/haxe-blockly) - Haxe wrapper for [Blockly](https://developers.google.com/blockly)
 
 ### Lua
 - 📚 [Awesome Lua](https://github.com/LewisJEllis/awesome-lua) - Awesome Lua packages and resources.
@@ -1005,6 +1028,7 @@ _Language specific game engine development libraries / frameworks / code._
 - JavaScript: Video
     - 💸 [Remotion](https://github.com/remotion-dev/remotion) - Create videos programmatically in React. [[Website](https://www.remotion.dev/)]
 - JavaScript: Visual Programming / Nodes
+    - 🎉 [Blockly](https://github.com/raspberrypifoundation/blockly) - Library for block-based visual programming editors. [[Website](https://www.blockly.com/)]
     - 🎉 [Butterfly](https://github.com/alibaba/butterfly) - Diagramming library concentrated on flow and field layout by _Alibaba_.
     - 🎉 [Drawflow](https://github.com/jerosoler/Drawflow) - Simple JavaScript flow library. [[Demo](https://jerosoler.github.io/Drawflow/)]
     - 🎉 [Flow](https://github.com/sunag/flow) - Node-graph library.
@@ -1299,7 +1323,7 @@ _Exploring specialty game engine / game development topics and features._
 - Dithering
     - 📚 [Dithering on the GPU](http://alex-charlton.com/posts/Dithering_on_the_GPU/) - Ordered dithering in glsl using 8x8 Bayer Dithering.
 - Fire
-    - 📚 [Fire Shader in GLSL](https://clockworkchilli.com/blog/8_a_fire_shader_in_glsl_for_your_webgl_games) - Fire intro shader using noise textures and masking.
+    - 📚 [Fire Shader in GLSL](https://web.archive.org/web/20260516171955/https://clockworkchilli.com/blog/8_a_fire_shader_in_glsl_for_your_webgl_games) - Fire intro shader using noise textures and masking.
     - 🌎 [Simplex 3D Noise](https://www.shadertoy.com/view/MllfDn) - Simplex noise fire simulation shader at ShaderToy.
 - Lines
     - 📚 [Drawing Lines](https://mattdesl.svbtle.com/drawing-lines-is-hard) - Techniques for 2D/3D line rendering.
@@ -1479,13 +1503,16 @@ _Resources to help bring video games and game engines alive._
 ### Graphic Assets
 - 💸 [Flaticon](https://www.flaticon.com) - Quality vector icons and stickers.
 - 💸 [Freepik](https://www.freepik.com) - Illustrations, photos, icons and presentation templates.
+- 🆓 [Game-icons.net](https://game-icons.net/) - SVG and PNG game icons, free with attribution.
 - 🆓 [Kenny](https://www.kenney.nl/assets) 🔥 - 2D/3D CC0 1.0 game graphics and other assets.
 - 🆓 [Open Game Art](https://opengameart.org) - Portal for free / public domain game art online.
+- 🆓 [Pixabay](https://pixabay.com/) - Free stock photos, illustrations and vector graphics.
 - 🆓 [Top Free Game Assets](https://itch.io/game-assets/free) - Top free game assets listed on _Itch.io_.
 
 ### Material Assets
 - 🆓 [AmbientCG](https://ambientcg.com) - Public domain materials for physically-based rendering.
 - 🆓 [Pmndrs Materials](https://github.com/pmndrs/market-assets/tree/main/files/materials) - Collection of public domain materials.
+- 🆓 [Poly Haven](https://polyhaven.com/) - CC0 PBR textures, HDRIs and 3D models.
 
 ### Model Assets
 - 🆓 [Pmndrs Market](https://github.com/pmndrs/market) - Collection of public domain models.

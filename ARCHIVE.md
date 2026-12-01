@@ -22,6 +22,10 @@ _Language specific game engine development libraries / frameworks / code._
 - C++: Game Engine w/Editor
     - 🎉 [SGEEngine](https://github.com/ongamex/SGEEngine) - Game engine with an editor usable as a sandbox.
 
+### Haxe
+- Haxe: Visual Programming / Nodes
+    - 🎉 [Haxe-Blockly](https://github.com/nickmain/haxe-blockly) - Haxe wrapper for [Blockly](https://developers.google.com/blockly)
+
 ### Zig
 - 🌎 [Zig Learn](https://ziglearn.org/) - Excellent Zig language resource.
 
