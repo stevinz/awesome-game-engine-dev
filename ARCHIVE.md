@@ -24,7 +24,7 @@ _Language specific game engine development libraries / frameworks / code._
 
 ### Haxe
 - Haxe: Visual Programming / Nodes
-    - 🎉 [Haxe-Blockly](https://github.com/nickmain/haxe-blockly) - Haxe wrapper for [Blockly](https://developers.google.com/blockly)
+    - 🎉 [Haxe-Blockly](https://github.com/nickmain/haxe-blockly) - Haxe wrapper for [Blockly](https://developers.google.com/blockly).
 
 ### Zig
 - 🌎 [Zig Learn](https://ziglearn.org/) - Excellent Zig language resource.
@@ -88,12 +88,12 @@ _Software to help with game engine / video game development._
 ### Audio Tools
 - Music
     - 🆓 [PixiTracker](https://warmplace.ru/soft/pixitracker/) - Quickly create musical sketches, chiptunes and sound experiments.
-    - 🆓 [SunVox](https://warmplace.ru/soft/sunvox/) - Powerful [modular synthesizer](https://en.wikipedia.org/wiki/Modular_synthesizer) with pattern-based sequencer ([tracker](https://en.wikipedia.org/wiki/Music_tracker)).
+    - 🆓 [SunVox](https://warmplace.ru/soft/sunvox/) - Powerful [modular synthesizer](https://en.wikipedia.org/wiki/Modular_synthesizer) with pattern-based sequencer (i.e. [tracker](https://en.wikipedia.org/wiki/Music_tracker)).
 
 ### Generative Art
 - Imaging
     - 💸 [DALL·E](https://en.wikipedia.org/wiki/DALL-E) - Create realistic images from natural language.
-    - 🆓 [Disco Diffusion](http://discodiffusion.com/) - Notebooks, models and techniques for AI art and animations.[[Source](https://github.com/alembics/disco-diffusion)]
+    - 🆓 [Disco Diffusion](http://discodiffusion.com/) - Notebooks, models and techniques for AI art and animations. [[Source](https://github.com/alembics/disco-diffusion)]
     - 💸 [Midjourney](https://www.midjourney.com/home/) - Image generation accessed through Discord.
     - 💸 [Replicate](https://replicate.com/) - Run open source models with a cloud API.
     - 💸 [Stable Diffusion](https://github.com/CompVis/stable-diffusion) - Latent text-to-image diffusion model.

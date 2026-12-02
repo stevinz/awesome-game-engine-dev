@@ -1186,12 +1186,12 @@ _Successful open source video games to pick apart and gain knowledge._
 ### C++
 - 🔒 [Doom 3](https://github.com/id-Software/DOOM-3) - _Doom 3_ GPL source release.
 - 🔒 [Dungeon Crawl: Stone Soup](https://github.com/crawl/crawl) - Classic roguelike adventure. [[Play](https://crawl.develz.org/)]
-- 🎉 [Etheral Legends](https://github.com/Soverance/EtherealLegends) - Indie Action RPG built with _Unreal Engine 4_. [[Steam](https://store.steampowered.com/app/428980/Ethereal_Legends/)]
+- 🎉 [Etheral Legends](https://github.com/Soverance/EtherealLegends) - Indie action RPG built with _Unreal Engine 4_. [[Steam](https://store.steampowered.com/app/428980/Ethereal_Legends/)]
 - 🔒 [GemRB](https://github.com/gemrb/gemrb) - Open source implementation of _Bioware_'s Infinity Engine.
 - 🔒 [NetHack](https://github.com/NetHack/NetHack) - Official _NetHack_ git repository.
 - 🎉 [OpenLara](https://github.com/XProger/OpenLara) - Classic _Tomb Raider_ open source engine. [[Play](http://xproger.info/projects/OpenLara/)]
 - 🎉 [TeeWorlds](https://github.com/teeworlds/teeworlds) - Retro multiplayer shooter. [[Website](https://teeworlds.com/)]
-- 🔒 [zDoom](https://github.com/ZDoom/gzdoom) - Modern, feature centric port for all Doom engine games.
+- 🔒 [zDoom](https://github.com/ZDoom/gzdoom) - Modern, feature centric port for all _Doom_ engine games.
 
 ### Java
 - 🔒 [Pixel Dungeon](https://github.com/watabou/pixel-dungeon) - Traditional roguelike game with pixel-art graphics and simple interface.
@@ -1307,7 +1307,7 @@ _Exploring specialty game engine / game development topics and features._
 
 ### Shaders
 - 📚 [3D Game Shaders For Beginners](https://lettier.github.io/3d-game-shaders-for-beginners/index.html) 🔥 - Shaders to improve your games. [[Source](https://github.com/lettier/3d-game-shaders-for-beginners)]
-- 📚 [Book of Shaders](https://thebookofshaders.com) 🔥 - Step-by-step guide through [Fragment Shaders](https://www.khronos.org/opengl/wiki/Fragment_Shader). [[Source](https://github.com/patriciogonzalezvivo/thebookofshaders)]
+- 📚 [Book of Shaders](https://thebookofshaders.com) 🔥 - Step-by-step guide through Fragment Shaders. [[Source](https://github.com/patriciogonzalezvivo/thebookofshaders)]
 - 🎉 [CrossShader](https://github.com/alaingalvan/CrossShader) - Cross-compiling shaders between GLSL, HLSL, Metal, and more.
 - 🌎 [Geeks3D Shader Library](https://www.geeks3d.com/shader-library/) - Postprocessing, lighting, utlities and many more.
 - 📚 [Review of Shader Languages](https://web.archive.org/web/20260201143258/https://alain.xyz/blog/a-review-of-shader-languages) - Differences between HLSL, GLSL, MSL, and WGSL.
