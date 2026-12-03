@@ -1444,6 +1444,7 @@ _Software to help with game engine / video game development._
 
 ### Modeling Tools
 - 💰 [3DS Max](https://www.autodesk.com/products/3ds-max/) - Classic software for 3D modeling and rendering.
+- 💸 [Almighty](https://almighty.you) - Browser-based AI 3D model generator (text/image to GLB, Mixamo-ready binary FBX 7.4, STL) plus 25+ free zero-upload local GLB/FBX/USDZ/VRM converters and an open MCP server.
 - 🆓 [ArmorPaint](https://armorpaint.org) - Physically-based texture painting, drop in your 3D models and paint. [[Source](https://github.com/armory3d/armortools)]
 - 💰 [Asset Forge](https://assetforge.io) - Create 3D models and 2D sprites using building blocks.
 - 🆓 [Blender](https://www.blender.org) 🔥 - Standard for open source 3D modeling. [[Source](https://github.com/blender/blender)]
