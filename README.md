@@ -1516,6 +1516,7 @@ _Resources to help bring video games and game engines alive._
 - 🆓 [Poly Haven](https://polyhaven.com/) - CC0 PBR textures, HDRIs and 3D models.
 
 ### Model Assets
+- 🆓 [Mint Free 3D Models](https://mint.gg/free-3d-models) - Collection of thousands of free CC0 1.0 GLB 3D models across 38 categories, no login required.
 - 🆓 [Pmndrs Market](https://github.com/pmndrs/market) - Collection of public domain models.
 - 🆓 [Poly Pizza](https://poly.pizza) - Build something beautiful with thousands of free low poly models.
 - 🆓 [Quaternius](https://quaternius.com) - Collection of CC0 1.0 3D models.
