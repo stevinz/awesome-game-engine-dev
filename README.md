@@ -1448,6 +1448,7 @@ _Software to help with game engine / video game development._
 - 💰 [Asset Forge](https://assetforge.io) - Create 3D models and 2D sprites using building blocks.
 - 🆓 [Blender](https://www.blender.org) 🔥 - Standard for open source 3D modeling. [[Source](https://github.com/blender/blender)]
 - 🆓 [Meshroom](https://alicevision.org/#meshroom) - 3D reconstruction, built with the [AliceVision](https://github.com/alicevision/AliceVision) framework. [[Source](https://github.com/alicevision/meshroom)]
+- 🆓 [Modelfy 3D File Converter](https://modelfy.art/3d-tools/file-converter) - Free browser-based 3D model converter supporting 128 formats (GLB, OBJ, FBX, STL, USDZ) for game asset pipelines.
 - 💸 [ZBrush](https://www.maxon.net/en/zbrush) - Simple and easy to use 3D sculpting tool.
 
 ### Particle Tools
