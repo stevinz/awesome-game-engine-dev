@@ -1414,6 +1414,7 @@ _Software to help with game engine / video game development._
 - 🌎 [Huemint](https://huemint.com) - Uses machine learning to generate colors for graphic design.
 - 🌎 [Lospec](https://lospec.com/palette-list) - Database of palettes for pixel art.
 - 🎉 [Palette Extractor](https://pixelpixi.github.io/spritewright/palette-extractor/) - Extract the palette from any sprite or image, export to GPL, ASE or hex. [[Source](https://github.com/pixelpixi/spritewright)]
+- 🎉 [OKLab Vector CBN Kit](https://github.com/soler-yang/oklab-vector-cbn-kit) - Zero-dependency OKLab perceptual palette quantizer, shared-arc vector region builder, and color-by-number toolkit. [[Demo](https://playcolorbynumber.com/)]
 - 🌎 [Paletton](https://paletton.com) - Explore complementary colors on the color wheel.
 
 ### Debugging / Profiling
