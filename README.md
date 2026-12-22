@@ -1465,6 +1465,7 @@ _Software to help with game engine / video game development._
 - 🎉 [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) - Open source pixel art multitool. [[Web Version](https://orama-interactive.itch.io/pixelorama)]
 - 💰 [Smear FX](https://codemanu.itch.io/smear-fx) - Make your 2D animations juicy by adding some smearing to them.
 - 💰 [Sprite Illuminator](https://www.codeandweb.com/spriteilluminator) - Create stunning light effects with 2D sprites in your game engine.
+- 💰 [SpriteSheetGen](https://spritesheetgen.com/) - AI 2D sprite sheet generator with transparent PNG, JSON, and Godot export plus free browser GIF/video converters. [[MCP](https://github.com/terror668/spritesheetgen)]
 - 💰 [Texture Packer](https://www.codeandweb.com/texturepacker) - Create sprite sheets and optimize your game graphics.
 
 ### Tilemap Editors
