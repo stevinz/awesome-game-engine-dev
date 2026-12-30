@@ -1205,6 +1205,7 @@ _Exploring specialty game engine / game development topics and features._
 
 ### Asset Pipeline / Formats
 - 📚 [glTF](https://www.khronos.org/gltf/) - Runtime 3D asset delivery format for scenes, meshes, materials, animations, data.
+- 🎉 [Indie 3D GLB Draco Kit](https://github.com/founden-bot/indie-3d-glb-draco-kit) - MIT CLI and Blender 4.x add-on for batch GLB Draco compression, WebP texture optimization, and triangle-budget validation.
 - 🎉 [KTX-Software](https://github.com/KhronosGroup/KTX-Software) - _Khronos_ texture container tools and library for KTX/KTX2 workflow.
 - 🎉 [MikkTSpace](https://github.com/mmikk/MikkTSpace) - Standard for tangent space used in baking tools to produce normal maps.
 
