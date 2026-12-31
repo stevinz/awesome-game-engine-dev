@@ -1521,6 +1521,7 @@ _Resources to help bring video games and game engines alive._
 - 🆓 [Quaternius](https://quaternius.com) - Collection of CC0 1.0 3D models.
 - 📚 [Retro3DGraphicsCollection](https://github.com/Miziziziz/Retro3DGraphicsCollection) - No attribution, retro (_PS1_ style) 3D graphics assets.
 - 💸 [Sketchfab](https://sketchfab.com) - Huge library of 3D assets.
+- 🆓 [Tanglement Low Poly City Pack](https://tanglement.ai/free-low-poly-city-pack/?utm_source=awesome-game-engine-dev&utm_medium=directory&utm_campaign=places-1231) - Six low poly buildings and six street props (.glb, .fbx, .blend), free for commercial use.
 
 <br />
 <br />
